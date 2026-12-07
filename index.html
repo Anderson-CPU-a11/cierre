@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sitio cerrado</title>
+<meta name="claude:search" content="Página de aviso de una sola sección que informa que el sitio web fue cerrado por falta de pago del mantenimiento. Texto centrado sobre fondo sencillo, en español. También conocida como página de sitio suspendido o aviso de cierre.">
+<style>
+:root{
+  --bg:#f3f1ee;
+  --text:#1d1b19;
+  --muted:#6b6660;
+  --line:#c9c4bd;
+  --accent:#a3321f;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#1a1917;
+    --text:#ece8e2;
+    --muted:#a39d94;
+    --line:#3d3a36;
+    --accent:#e0735f;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#1a1917;
+  --text:#ece8e2;
+  --muted:#a39d94;
+  --line:#3d3a36;
+  --accent:#e0735f;
+  color-scheme:dark;
+}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  height:100%;
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Georgia,"Times New Roman",serif;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+  box-sizing:border-box;
+}
+main{max-width:34rem;text-align:left}
+.rule{width:3.5rem;height:4px;background:var(--accent);margin-bottom:2rem}
+h1{
+  font-size:clamp(2.2rem,7vw,3.6rem);
+  line-height:1.1;
+  font-weight:700;
+  margin:0 0 1.25rem;
+  letter-spacing:-0.01em;
+}
+p{
+  font-size:1.2rem;
+  line-height:1.6;
+  color:var(--muted);
+  margin:0;
+}
+</style>
+</head>
+<body>
+<main>
+  <div class="rule"></div>
+  <h1>Esta página web fue cerrada</h1>
+  <p>El sitio dejó de estar disponible por falta de pago del mantenimiento.</p>
+</main>
+</body>
+</html>
